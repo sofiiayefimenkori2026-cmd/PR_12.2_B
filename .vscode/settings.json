@@ -1,0 +1,17 @@
+{
+    "testMate.cpp.test.executables": "tests/UnitTest_*",
+    "testMate.cpp.test.parallelExecutionLimit": 1,
+    "testMate.cpp.discovery.gracePeriodForMissing": 10,
+    "files.associations": {
+        "iostream": "cpp",
+        "iomanip": "cpp",
+        "fstream": "cpp",
+        "string": "cpp",
+        "doctest.h": "cpp"
+    },
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.cStandard": "c11",
+    "editor.tabSize": 4,
+    "files.encoding": "utf8"
+}
